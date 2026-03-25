@@ -1,0 +1,43 @@
+============================================================
+IC REPORT  |  target: fwd_ret_7d
+Panel rows: 29,093  |  Coins: 15
+============================================================
+                           IC      n
+feature                             
+trend_efficiency_14d   0.0688  28988
+price_accel            0.0658  28988
+min_ret_30d            0.0598  28988
+turnover_ratio         0.0576  28988
+downside_vol_30d      -0.0566  28988
+market_ret_30d         0.0566  28988
+ret_30d                0.0532  28988
+sharpe_mom_30d         0.0529  28988
+market_momentum        0.0523  28988
+dvol_trend             0.0510  28988
+skew_30d               0.0501  28988
+vol_30d               -0.0416  28988
+trend_consistency_30d  0.0405  28988
+drawdown_90d_rank      0.0335  28988
+dist_atl              -0.0323  28988
+upside_capture_30d     0.0318  28988
+cmf_20                 0.0314  28988
+ad_ratio_20d           0.0314  28988
+vol_90d               -0.0307  28988
+dist_52w_high_rank     0.0283  28988
+vol_90d_rank          -0.0275  28988
+vol_90d_rank          -0.0275  28988
+stoch_k                0.0275  28988
+min_ret_30d_rank       0.0263  28988
+min_ret_30d_rank       0.0263  28988
+dist_atl_rank          0.0261  28988
+dist_atl_rank          0.0261  28988
+atr_pct_rank          -0.0246  28988
+gk_vol_21_rank        -0.0243  28988
+downside_vol_30d_rank -0.0231  28988
+downside_vol_30d_rank -0.0231  28988
+zscore_90d_rank        0.0228  28988
+price_vs_ma50          0.0225  28988
+ret_365d               0.0210  28988
+macd_gap_rank          0.0210  28988
+bb_width               0.0204  28988
+size_proxy_rank        0.0202  28988

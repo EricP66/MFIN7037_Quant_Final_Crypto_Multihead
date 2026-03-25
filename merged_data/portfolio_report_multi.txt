@@ -1,0 +1,76 @@
+========================================================================
+MULTI-COIN CROSS-SECTIONAL PORTFOLIO  BACKTEST REPORT
+========================================================================
+
+STRATEGY
+------------------------------------------------------------------------
+  Universe        : 15 coins
+  Direction       : Long-only
+  Selection       : Top 30% by pred_ret (≈ 4 coins)
+  Weighting       : Signal-weighted (softmax of pred_ret)
+  Rebal frequency : every 7 days
+  Bear cash filter: ON  breadth<0.4 AND avg_ma200<-0.05
+  Days in cash    : 0.0% of trading days
+  Min holdings    : 3 coins per rebal
+  Max coin weight : 40%
+
+COST MODEL
+------------------------------------------------------------------------
+  Taker fee/side  : 0.040%
+  Slippage/side   : 0.020%
+  Cost/side       : 0.060%
+  Rebalances      : 180
+  Total cost paid : 9.204%
+  Avg holdings    : 3.9 coins
+
+========================================================================
+PERFORMANCE — FULL OOS
+------------------------------------------------------------------------
+  Total return   :   169.61%
+  Ann return     :    33.28%
+  Ann vol        :    70.64%
+  Sharpe         :   0.4712
+  Sortino        :   0.6883
+  Max drawdown   :   -61.35%
+  Calmar         :   0.5426
+  Hit rate       :    51.19%
+  Profit factor  :   1.1225
+
+========================================================================
+PERFORMANCE — WALK-FORWARD (excl. holdout)
+------------------------------------------------------------------------
+  Total return   :   113.10%
+  Ann return     :    77.34%
+  Ann vol        :    60.46%
+  Sharpe         :   1.2793
+  Sortino        :   1.7265
+  Max drawdown   :   -35.75%
+  Calmar         :   2.1634
+  Hit rate       :    52.07%
+  Profit factor  :   1.2033
+
+========================================================================
+PERFORMANCE — HOLDOUT (2024-01-01 ->)
+------------------------------------------------------------------------
+  Total return   :    26.52%
+  Ann return     :    11.67%
+  Ann vol        :    76.29%
+  Sharpe         :   0.1529
+  Sortino        :    0.233
+  Max drawdown   :   -61.35%
+  Calmar         :   0.1902
+  Hit rate       :    50.64%
+  Profit factor  :   1.0834
+
+========================================================================
+BENCHMARK — EQUAL-WEIGHT BUY & HOLD (all coins)
+------------------------------------------------------------------------
+  Total return   :   -61.13%
+  Ann return     :   -23.95%
+  Ann vol        :    66.52%
+  Sharpe         :    -0.36
+  Sortino        :  -0.4719
+  Max drawdown   :   -79.84%
+  Calmar         :  -0.2999
+  Hit rate       :    51.43%
+  Profit factor  :   0.9893
